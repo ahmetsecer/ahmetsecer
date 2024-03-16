@@ -5,6 +5,10 @@
 ![codeLegt](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)
 </p>
 
+<p align="center">
+  <img src="[demo.gif](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)" alt="animated" />
+</p>
+
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmetsecer&label=Profile%20views&color=0e75b6&style=flat" alt="ahmetsecer" /> </p>
