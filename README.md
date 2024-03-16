@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="[demo.gif](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)" alt="animated" />
+  <img src="https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)" alt="animated" />
 </p>
 
 
