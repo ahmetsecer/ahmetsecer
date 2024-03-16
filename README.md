@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ahmet Seçer</h1>
 <h3 align="center">A passionate frontend developer from Turkey</h3>
 
-<p align="center"> <p><img align="left" src="![codeLegt](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)" alt="ahmetsecer" /></p> </p>
+<p align="center"> <p><img align="left" src=![codeLegt](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2) alt="ahmetsecer" /></p> </p>
 
 
 
