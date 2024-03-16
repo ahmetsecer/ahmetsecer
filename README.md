@@ -1,14 +1,10 @@
 <h1 align="center">Hi 👋, I'm Ahmet Seçer</h1>
 <h3 align="center">A passionate frontend developer from Turkey</h3>
 
-<p align="center">
-![codeLegt](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)
-</p>
-![codeLive](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/c90e8e65-0b28-42db-b613-8d5540a82916)
-
+![codeLiveT](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/4d449511-9aed-44ce-a23e-f54958e1fbdc)
 
 <p align="center">
-  <img src="https://github.com/ahmetsecer/ahmetsecer/assets/60434610/c90e8e65-0b28-42db-b613-8d5540a82916))" alt="animated" />
+  <img src="https://github.com/ahmetsecer/ahmetsecer/assets/60434610/4d449511-9aed-44ce-a23e-f54958e1fbdc" alt="animated" />
 </p>
 
 
