@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ahmet Seçer</h1>
 <h3 align="center">A passionate frontend developer from Turkey</h3>
 
-<h3 align="center">![codeLegt](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)</h3>
+<p align="center">![codeLegt](https://github.com/ahmetsecer/ahmetsecer/assets/60434610/bb43b1b8-34b2-4d18-a62b-8c4051d785b2)</p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmetsecer&label=Profile%20views&color=0e75b6&style=flat" alt="ahmetsecer" /> </p>
 
