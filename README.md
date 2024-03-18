@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ahmet Seçer</h1>
-<h3 align="center">A passionate frontend developer from Turkey</h3>
+<h3 align="center">Software is a magical thing that only grows in importance over time</h3>
 
 <p align="center">
   <img src="https://github.com/ahmetsecer/ahmetsecer/assets/60434610/4d449511-9aed-44ce-a23e-f54958e1fbdc" alt="animated" />
